@@ -17,15 +17,15 @@
   <text x="714" y="58" text-anchor="end" fill="#ecfeff" font-family="Segoe UI, Arial, sans-serif" font-size="13">public original repos</text>
   <text x="46" y="106" fill="#0f172a" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="650">Rust</text>
   <rect x="170" y="92" width="500" height="18" rx="9" fill="#f1f5f9"/>
-  <rect x="170" y="92" width="233" height="18" rx="9" fill="#dea584"/>
-  <text x="690" y="106" text-anchor="end" fill="#475569" font-family="Segoe UI, Arial, sans-serif" font-size="13">46.7%</text>
+  <rect x="170" y="92" width="232" height="18" rx="9" fill="#dea584"/>
+  <text x="690" y="106" text-anchor="end" fill="#475569" font-family="Segoe UI, Arial, sans-serif" font-size="13">46.6%</text>
   <text x="46" y="131" fill="#0f172a" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="650">C++</text>
   <rect x="170" y="117" width="500" height="18" rx="9" fill="#f1f5f9"/>
   <rect x="170" y="117" width="130" height="18" rx="9" fill="#f34b7d"/>
-  <text x="690" y="131" text-anchor="end" fill="#475569" font-family="Segoe UI, Arial, sans-serif" font-size="13">26.1%</text>
+  <text x="690" y="131" text-anchor="end" fill="#475569" font-family="Segoe UI, Arial, sans-serif" font-size="13">26.0%</text>
   <text x="46" y="156" fill="#0f172a" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="650">C</text>
   <rect x="170" y="142" width="500" height="18" rx="9" fill="#f1f5f9"/>
-  <rect x="170" y="142" width="52" height="18" rx="9" fill="#555555"/>
+  <rect x="170" y="142" width="51" height="18" rx="9" fill="#555555"/>
   <text x="690" y="156" text-anchor="end" fill="#475569" font-family="Segoe UI, Arial, sans-serif" font-size="13">10.4%</text>
   <text x="46" y="181" fill="#0f172a" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="650">HTML</text>
   <rect x="170" y="167" width="500" height="18" rx="9" fill="#f1f5f9"/>
@@ -33,8 +33,8 @@
   <text x="690" y="181" text-anchor="end" fill="#475569" font-family="Segoe UI, Arial, sans-serif" font-size="13">7.6%</text>
   <text x="46" y="206" fill="#0f172a" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="650">Shell</text>
   <rect x="170" y="192" width="500" height="18" rx="9" fill="#f1f5f9"/>
-  <rect x="170" y="192" width="32" height="18" rx="9" fill="#89e051"/>
-  <text x="690" y="206" text-anchor="end" fill="#475569" font-family="Segoe UI, Arial, sans-serif" font-size="13">6.5%</text>
+  <rect x="170" y="192" width="33" height="18" rx="9" fill="#89e051"/>
+  <text x="690" y="206" text-anchor="end" fill="#475569" font-family="Segoe UI, Arial, sans-serif" font-size="13">6.7%</text>
   <text x="46" y="231" fill="#0f172a" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="650">Python</text>
   <rect x="170" y="217" width="500" height="18" rx="9" fill="#f1f5f9"/>
   <rect x="170" y="217" width="5" height="18" rx="9" fill="#3572A5"/>
